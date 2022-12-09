@@ -328,6 +328,7 @@ Complete requests:	10000000
 Failed requests:	0
 Content transferred:	20000000000 bytes
 Requests per second:	85002.94 [#/sec] (mean)
+
 ```
 ### Benchmark Results
 
